@@ -1,0 +1,18 @@
+body {
+  background-color: #fff8ef;
+  color: #3b2a20;
+  font-family: Georgia, serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
